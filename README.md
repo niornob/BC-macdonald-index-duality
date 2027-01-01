@@ -31,7 +31,7 @@ Compare §1, equation (1) of [index-duality.pdf](Theory/Index-duality/index-dual
 For each root $\alpha$ and level $j\ge 0$, write $x_{\alpha,j}=q^j z^\alpha$. Expanding the two denominators as geometric series gives the product whose constant term defines $F_R$.
 
 $$
-F_R(q,t,v)=\operatorname{CT}_z
+F_R(q,t,v)=\mathrm{CT}_z
 \prod_{\alpha\in R}\prod_{j\ge 0}
 \frac{(1-x_{\alpha,j})(1-tv x_{\alpha,j})}
      {(1-t x_{\alpha,j})(1-v x_{\alpha,j})}.
